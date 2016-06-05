@@ -10,5 +10,6 @@ Flantterの更新履歴
 * アルファテスト版公開
 
 
+### 以前のリリースノート
 version 2 以前のリリースノートはこちらよりどうぞ
 [https://github.com/cucmberium/Flantter/wiki/ReleaseNote](https://github.com/cucmberium/Flantter/wiki/ReleaseNote)
