@@ -32,7 +32,6 @@
 * `||` - OR
 * `&&` - AND
 * `!` - NOT
-
 * `+` - プラス(足し算)(Numeric Only)
 * `-` - マイナス(引き算)(Numeric Only)
 * `*` - かける(掛け算)(Numeric Only)
