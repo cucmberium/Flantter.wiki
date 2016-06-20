@@ -33,6 +33,12 @@
 * `&&` - AND
 * `!` - NOT
 
+* `+` - プラス(足し算)(Numeric Only)
+* `-` - マイナス(引き算)(Numeric Only)
+* `*` - かける(掛け算)(Numeric Only)
+* `/` - わる(割り算)(Numeric Only)
+* `%` - あまりを求める(剰余)(Numeric Only)
+
 
 ### 予約語など
 以下の予約語などが存在します
