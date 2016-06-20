@@ -27,6 +27,8 @@
 * `!StartsWith` - 左辺が右辺の文字列で始まっていない場合にTrueを返します(String Only)
 * `!EndsWith` - 左辺が右辺の文字列で終わっていない場合にTrueを返します(String Only)
 * `!RegexMatch` - 左辺の文字列に対し右辺の正規表現を使用し、マッチしない場合Trueを返します(String Only)
+* `In` - 左辺の文字列が右辺の配列に含まれる場合Trueを返します(Array Only)
+* `!In` - 左辺の文字列が右辺の配列に含まれない場合Trueを返します(Array Only)
 * `||` - OR
 * `&&` - AND
 * `!` - NOT
@@ -40,6 +42,7 @@
 * `""` - `"` で囲った文字は文字列として認識されます(String)
 * `1234567890` - 数字は整数型として認識されます(小数などは非対応)(Numeric)
 * `Null` - Nullと認識されます(Stringに対して有効)
+* `["test", "test2"]` - 配列と認識されます (Numeric, String両方対応、混在不可)
 
 ### リテラル
 以下のリテラルが使用可能です
