@@ -127,6 +127,14 @@
 
 `(Entities.Medias.Count > 0)`
 
+Pixivの画像が含まれ人気なツイート(250ふぁぼ以上)のツイートを抽出する場合
+
+`(Entities.Medias.Count > 0 && Text Contains "pixiv" && FavoriteCount >= 250)`
+
+* 特定ユーザーのツイートを抽出したい
+
+`(User.ScreenName In ["cucmberium", "Flantter"])`
+
 ## ミュートフィルタの例
 
 * テキストに`～な人RT`というものが含まれないツイートを抽出したい
