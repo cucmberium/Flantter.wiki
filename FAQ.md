@@ -85,7 +85,7 @@ IMEのバグです。
 
 もしかしたら実装予定リストに既に追加されている場合があります。
 
-Flantterプロジェクト内のMemo.txtを確認しましょう。
+[Issue](https://github.com/cucmberium/Flantter.MilkyWay/issues)を確認してみましょう。
 
 ## 名前の由来
 
