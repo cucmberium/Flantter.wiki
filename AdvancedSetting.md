@@ -26,10 +26,13 @@ Windowsにインストールされたフォントをツイートの表示に用�
 
 ## カスタムテーマ
 
-後のアップデートにて大規模な変更が行われる可能性があるため現在は説明を省いています。
-分かる人のみ以下からテンプレートをダウンロードしてお使いください。
+Flantterでは各コントロールやカラムの背景色などを自分で変更することが可能です。
+細かく設定することが可能ですが少しむずかしいため、分かる人のみ以下からテンプレートをダウンロードしてお使いください。
 
 [https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins](https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins)
+
+基本的な色を変更したい場合はDefault.xamlを変更してください。
+[https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins/Default.xaml](https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins/Default.xaml)
 
 色の指定は以下のように行います。
 
@@ -41,3 +44,6 @@ Windowsにインストールされたフォントをツイートの表示に用�
 * `BB` - Blue 青の濃さ (0(00) - 255(FF) ,16進数表記)
 
 RGBAの順番ではないのでご注意ください。
+
+その他不明な点がある場合はサポートアカウント([@Flantter](https://twitter.com/Flantter))に質問していただければ、
+その点についてお答えします。
