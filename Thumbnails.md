@@ -19,7 +19,6 @@
 * `Twitgoo` - twitgoo.com
 * `フォト蔵` - photozou.jp
 * `flicker` - flicker.com
-* `DropBox` - dropbox.com
 * `ニコニコ動画` - nicovideo.jp (動画の再生も可能)
 * `Youtube` - youtube.com | youtu.be (動画の再生も可能)
 * `Vine` - vine.co (動画の再生も可能)
