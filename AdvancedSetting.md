@@ -31,9 +31,6 @@ Flantterでは各コントロールやカラムの背景色などを自分で変
 
 [https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins](https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins)
 
-基本的な色を変更したい場合はDefault.xamlを変更してください。
-[https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins/Default.xaml](https://github.com/cucmberium/Flantter.MilkyWay/tree/master/Flantter.MilkyWay/Themes/Skins/Default.xaml)
-
 色の指定は以下のように行います。
 
 `#AARRGGBB`
