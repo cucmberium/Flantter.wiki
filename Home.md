@@ -1,3 +1,5 @@
+For English users : [[Home|Home_en]]
+
 Flantter (読み方:ふらんったー) の情報を載せるページです
 
 ## Release Notes
