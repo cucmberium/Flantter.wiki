@@ -22,7 +22,7 @@ It will be nice if you let the author know the symptoms if you can not get bette
 There is also a possibility of an error on the Windows side,
 Please make a bug report after carefully checking the state of PC such as memory and free space of storage.
 
-# A bit heavy at startup
+## A bit heavy at startup
 
 Since all the tabs are updated at the same time, there is a problem that the operation becomes slightly heavy.
 Since you can set tabs to be updated at startup, we can expect a slight weight saving by turning off unnecessary tab startup updates.
