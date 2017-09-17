@@ -31,7 +31,7 @@ There is a possibility that the operation may be slightly heavy at the time of s
 
 By turning off, you can reduce the startup time and memory usage.
 
-### # Number of tweets saved
+#### Number of tweets saved
 You can specify how many tweets to save as data.
 The more storage you use, the more storage you use, the slightly heavier the operation.
 
