@@ -1,4 +1,4 @@
-# Application does not start, startup is too slowly
+## Application does not start, startup is too slowly
 
 If you are using an IME other than Microsoft's standard IME, please change to the standard IME.
 If you try out the boot several times and still do not improve it please try rebooting the PC.
@@ -14,7 +14,7 @@ Moreover, it may be improved by reinstalling the application etc.
 
 If you still can not get better, please contact [@Flantter] (https://twitter.com/Flantter).
 
-# Application terminated abnormally
+## Application terminated abnormally
 
 The possibility of a bug in Flantter is great. Error information is collected automatically, so it will be fixed if a problem is identified.
 It will be nice if you let the author know the symptoms if you can not get better forever. Priority is fixed.
@@ -33,7 +33,7 @@ The default setting scrolls only when the scroll bar is at the top.
 
 Since you can set the operation at scroll from setting, please check once.
 
-# The timeline scroll animation is heavy
+## The timeline scroll animation is heavy
 
 Animation can be selected from the setting.
 `ScrollToTop` is heaviest, but it moves slimy.
