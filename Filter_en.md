@@ -83,7 +83,7 @@ The following literals are available
 * `Entities.Medias.Count` - Number of media in Tweet (Numeric)
 * `Entities.UserMentions.Count` - Number of users in tweets (Numeric)
 
-##### `User` or less
+##### `User`
 
 * `User.CreateAt` - Date and time the user created the account (DateTime)
 * `User.Description` - User's Bio (String)
@@ -142,7 +142,7 @@ There are also literals etc. not on the document.
 
 `(Text Contains 'RT')`
 
-In case of hashtag only
+* In case of hashtag only
 
 `(Text RegexMatch "#.*RT")`
 
