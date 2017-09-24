@@ -1,8 +1,14 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.2 - 2017/09/24
+* Fix various bugs
+* Fix to make it easier to see the image to be posted
+* Add feature to resize large images
+* Add favorite count to tweet
+
 ## Version 3.2.1 - 2017/09/17
-* Fixed various bugs
+* Fix various bugs
 * Easy access to post settings
 * Add shortcut key for account change
 * Implement feature to see the user's media tweets
