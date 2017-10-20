@@ -1,6 +1,12 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.3 - 2017/10/20
+* Support for Mastodon 2.0
+* Support mastodon content warning
+* Fix bug about posting image
+* Fix the problem that setting disappears at startup
+
 ## Version 3.2.2 - 2017/09/24
 * Fix various bugs
 * Fix to make it easier to see the image to be posted
