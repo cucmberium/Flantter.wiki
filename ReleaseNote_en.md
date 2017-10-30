@@ -1,6 +1,12 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.4 - 2017/10/30
+* Delete background notification (scheduled to implement push notification)
+* Partial layout correction
+* Improve application performance
+* Fixed a bug that failed to start from toast notification
+
 ## Version 3.2.3 - 2017/10/20
 * Support for Mastodon 2.0
 * Support mastodon content warning
