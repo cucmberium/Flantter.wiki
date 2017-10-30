@@ -10,10 +10,6 @@ Please note that conversations more than one week ago and conversations with thr
 In the list stream, we can not get tweets of key accounts due to Twitter specifications.
 Therefore, we can make a pseudo display using tweets of some key accounts among tweets received on user stream.
 
-## Background notification
-When this function is turned on, if either the reply notification, DM notification, or both are ON in the notification setting,
-Check the tweets every 15 minutes in the background and notify you if there is a reply DM.
-
 ## Change font
 We will use fonts installed on Windows to display tweets.
 `Yu Gothic UI` and` Meiryo UI` are recommended.
