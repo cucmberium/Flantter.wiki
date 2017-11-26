@@ -1,9 +1,14 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.5 - 2017/11/26
+
+* Implement push notification
+* Partial layout correction
+* Fixed some bugs.
+
 ## Version 3.2.4 - 2017/10/30
 * Delete background notification (scheduled to implement push notification)
-* Partial layout correction
 * Improve application performance
 * Fixed a bug that failed to start from toast notification
 
