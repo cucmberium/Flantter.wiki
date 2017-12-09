@@ -80,7 +80,7 @@
 
 * `Entities.Urls.Count` - ツイート内のURLの数(Numeric)
 * `Entities.HashTags.Count` - ツイート内のハッシュタグの数(Numeric)
-* `Entities.Medias.Count` - ツイート内のメディアの数(Numeric)
+* `Entities.Media.Count` - ツイート内のメディアの数(Numeric)
 * `Entities.UserMentions.Count` - ツイート内のユーザーの数(Numeric)
 
 ##### `User`以下
@@ -125,11 +125,11 @@
 
 * 画像や動画を抽出したい
 
-`(Entities.Medias.Count > 0)`
+`(Entities.Media.Count > 0)`
 
 Pixivの画像が含まれ人気なツイート(250ふぁぼ以上)のツイートを抽出する場合
 
-`(Entities.Medias.Count > 0 && Text Contains "pixiv" && FavoriteCount >= 250)`
+`(Entities.Media.Count > 0 && Text Contains "pixiv" && FavoriteCount >= 250)`
 
 * 特定ユーザーのツイートを抽出したい
 
