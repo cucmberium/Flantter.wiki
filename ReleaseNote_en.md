@@ -1,11 +1,16 @@
 # Release notes
 Update history of Flantter
 
-## Version 3.2.5 - 2017/11/26
+## Version 3.2.6 - 2017/11/26
+* Add list editing function
+* Implement mastodon list feature
+* Supports custom emoji display in Mastodon
+* Fixed some bugs
 
+## Version 3.2.5 - 2017/11/26
 * Implement push notification
 * Partial layout correction
-* Fixed some bugs.
+* Fixed some bugs
 
 ## Version 3.2.4 - 2017/10/30
 * Delete background notification (scheduled to implement push notification)
