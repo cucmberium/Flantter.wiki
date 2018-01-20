@@ -1,6 +1,9 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.7 - 2017/11/20
+* Fixed some bugs
+
 ## Version 3.2.6 - 2017/11/26
 * Add list editing function
 * Implement mastodon list feature
