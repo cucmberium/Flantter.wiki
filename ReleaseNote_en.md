@@ -1,6 +1,11 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.2.8 - 2017/02/04
+* Revert custom emoji display
+* Fixed some bugs
+* Add settings that not connect to UserStreaming at startup
+
 ## Version 3.2.7 - 2017/11/20
 * Fixed some bugs
 
