@@ -1,15 +1,21 @@
 # Release notes
 Update history of Flantter
 
-## Version 3.2.8 - 2017/02/04
+## Version 3.2.9 - 2018/04/16
+* Supports 280 characters on Twitter
+* Add shortcut key
+* Add feature to check who favorited the target toot
+* Fixed some bugs
+
+## Version 3.2.8 - 2018/02/04
 * Revert custom emoji display
 * Fixed some bugs
 * Add settings that not connect to UserStreaming at startup
 
-## Version 3.2.7 - 2017/11/20
+## Version 3.2.7 - 2018/01/20
 * Fixed some bugs
 
-## Version 3.2.6 - 2017/11/26
+## Version 3.2.6 - 2018/01/09
 * Add list editing function
 * Implement mastodon list feature
 * Supports custom emoji display in Mastodon
