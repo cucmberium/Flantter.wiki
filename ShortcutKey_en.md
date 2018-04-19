@@ -46,6 +46,8 @@ It is a function that can operate tweets etc. by pressing a specific key when th
 ### Account operation related
 
 * `Alt+Num` - Switch to the account assigned to Num's numbers (numbers are assigned from 1 in the order of registration)
+* `Ctrl+→` - Switch to the right account
+* `Ctrl+←` - Switch to the left account
 
 -----
 
