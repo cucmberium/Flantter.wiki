@@ -1,6 +1,10 @@
 # リリースノート
 Flantterの更新履歴
 
+## Version 3.3.0 - 2018/08/13
+* UIを修正
+* UserStreamの廃止に対応
+
 ## Version 3.2.9 - 2018/04/16
 * Twitterでの文字数を280字に対応
 * Mastodonでの文字数カウンタを修正
