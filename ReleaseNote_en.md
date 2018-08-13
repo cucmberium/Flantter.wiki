@@ -1,6 +1,10 @@
 # Release notes
 Update history of Flantter
 
+## Version 3.3.0 - 2018/08/13
+* Fixed UI
+* Response to the deprecation of UserStream
+
 ## Version 3.2.9 - 2018/04/16
 * Supports 280 characters on Twitter
 * Add shortcut key
