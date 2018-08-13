@@ -6,10 +6,6 @@ This will allow you to display the future conversation in a single shot, or you 
 When this function is turned on, we display the future conversation using the search API when displaying the conversation.
 Please note that conversations more than one week ago and conversations with three or more people cannot be acquired normally
 
-## Complement a list stream with user stream
-In the list stream, we can not get tweets of key accounts due to Twitter specifications.
-Therefore, we can make a pseudo display using tweets of some key accounts among tweets received on user stream.
-
 ## Change font
 We will use fonts installed on Windows to display tweets.
 `Yu Gothic UI` and` Meiryo UI` are recommended.
